@@ -52,6 +52,7 @@ MEGJEGYZÉS: Ubuntu 22.04+ / Debian 12+ rendszerre tervezve.
 3.1  Fájlok letöltése GitHubról
 ---------------------------------
   git clone https://github.com/domonkosadeo-ai/linuxapacheserver.git
+  
   cd linuxapacheserver
 
   [Ha nincs git: sudo apt install git -y]
